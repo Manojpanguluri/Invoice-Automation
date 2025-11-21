@@ -1,0 +1,25 @@
+ACME CORPORATION
+123 Business Street
+New York, NY 10001
+Phone: (555) 123-4567
+
+INVOICE
+Invoice No: INV-2025-001
+Date: 11/15/2025
+
+Bill To:
+Global Solutions Inc.
+456 Corporate Avenue
+Los Angeles, CA 90210
+
+Item Description            Quantity    Unit Price    Total
+Consulting Services         10          $150.00       $1,500.00
+Software License            1           $500.00       $500.00
+Training Workshop           5           $200.00       $1,000.00
+
+Subtotal:                                   $3,000.00
+Tax (8.5%):                                 $255.00
+Total Amount:                               $3,255.00
+
+Expected Delivery Date: 12/01/2025
+Raised By: John Smith
